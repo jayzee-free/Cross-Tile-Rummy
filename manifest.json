@@ -1,6 +1,6 @@
 {
   "name": "Cross Tile Rummy",
-  "short_name": "Tile Rummy",
+  "short_name": "Cross Rummy",
   "description": "Crossword-style tile rummy: play the computer, pass the phone, or play friends online.",
   "start_url": "./",
   "scope": "./",
