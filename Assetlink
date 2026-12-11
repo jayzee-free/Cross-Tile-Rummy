@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.shortlegsunlimited.crossrummy",
+        "sha256_cert_fingerprints": 
+["2D:48:DE:87:A1:E3:6E:9D:01:D2:34:B1:2D:9E:36:EF:77:90:9B:EB:3C:5F:61:51:C2:0E:4D:47:15:83:AE:1D"]
+      }
+    }]
